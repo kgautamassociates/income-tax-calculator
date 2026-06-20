@@ -104,7 +104,7 @@ export default function IncomeTaxCalculator() {
         <div className="max-w-4xl mx-auto flex items-center justify-between">
           <div>
             <p className="text-xs font-semibold tracking-widest uppercase text-blue-200 mb-0.5">
-              K Gautam Associates
+              Kanhaiya Gautam & Associates
             </p>
             <h1 className="text-xl font-bold leading-tight">Income Tax Calculator</h1>
             <p className="text-blue-200 text-xs mt-0.5">FY 2024-25 &nbsp;|&nbsp; AY 2025-26</p>
