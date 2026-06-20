@@ -110,7 +110,7 @@ export default function IncomeTaxCalculator() {
             <p className="text-blue-200 text-xs mt-0.5">FY 2024-25 &nbsp;|&nbsp; AY 2025-26</p>
           </div>
           <a
-            href="https://kgautam.in/tools"
+            href="https://kgautam.in/tools/"
             className="text-xs text-blue-200 hover:text-white border border-blue-300 hover:border-white px-3 py-1.5 rounded transition-colors"
           >
             Back to Tools
